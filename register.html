@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="New folder/index.js" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+
+
+  <div class="container my-5 text-center ">
+       
+
+        <div id="bageTow" class="group m-auto w-75 p-5 " >
+            <h1>Smart Login System</h1>
+
+            <input  oninput="validateForm(this)" id="signupName" class="form-control my-3" placeholder="Enter your name" type="text">
+            <input  oninput="validateForm(this)" id="signupEmail" class="form-control my-3" placeholder="Enter your email" type="email">
+
+            <input  oninput="validateForm(this)" id="signupPassword" class="form-control my-3" placeholder="Enter  password" type="password">
+            <p id="incorrect" class="d-none text-white"> All input is reqired</p>
+            <p id="correct" class="d-none text-white">sucsess</p>
+          
+            <!-- <p id="msg" class=" text-white"></p> -->
+
+
+            <button onclick=" signUp()" class="btn btn-outline-info w-100 my-3">Sign Up</button>
+            <p class="text-white">You have an account? <a class="text-white" href="index.html">Sign Up</a></p>
+        </div>
+    </div>
+
+   
+
+    <script src="New folder/index.js"></script>
+    <script src="New folder/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

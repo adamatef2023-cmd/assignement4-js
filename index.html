@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="New folder/index.js" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+
+
+  <div class="container my-5 text-center ">
+        <div id="bageOne" class="group m-auto w-75 p-5 ">
+            <h1>Smart Login System</h1>
+
+            <input oninput="validateGet(this)" id="signinEmail" class="form-control my-3" placeholder="Enter your email" type="text">
+            <input oninput="validateGet(this)" id="signinPassword" class="form-control my-3" placeholder="Enter your password" type="password">
+            <p id="false" class="d-none text-white"> incorrect email or password</p>
+            <p id="true" class="d-none text-white"> SUCSESS</p>
+
+
+            <button onclick="login()" class="btn btn-outline-info w-100 my-3">Login</button>
+            <p class="text-white">Don’t have an account? <a class="text-white" href="register.html">Sign Up</a></p>
+
+        </div>
+
+
+
+       
+    </div>
+
+   
+    <script src="New folder/index.js"></script>
+    <script src="New folder/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
